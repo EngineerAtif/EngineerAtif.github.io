@@ -9,7 +9,7 @@ const initialProjects = [
             "assets/projects/minimalist-led-acrylic-pendant-enclosure-design-1780373707747-3.png",
             "assets/projects/minimalist-led-acrylic-pendant-enclosure-design-1780373712699-4.png"
         ],
-        "description": "Designed a premium, ultra-compact enclosure for an illuminated acrylic car mirror pendant within a strict 20mm height constraint. Optimized the internal space to seamlessly package a 200mAh LiPo battery, Type-C charging port, tactile button, and LED light array. Engineered a precision 6mm slot to maximize the edge-lighting \"pipe\" effect into the acrylic plate. Modeled with strict tolerances and wall thicknesses optimized for SLA/FDM 3D printing to ensure a high-quality, functional first physical prototype. Delivered STEP & STL files.",
+        "description": "Designed a premium, ultra-compact enclosure for an illuminated acrylic car mirror pendant within a strict 20mm height constraint. Optimized the internal space to seamlessly package a LiPo battery, Type-C charging port, tactile button, and LED light array. Engineered a precision 6mm slot to maximize the edge-lighting \"pipe\" effect into the acrylic plate. Modeled with strict tolerances and wall thicknesses optimized for SLA/FDM 3D printing to ensure a high-quality, functional first physical prototype. Delivered STEP & STL files.",
         "tags": [
             "Mechanical Design",
             "SolidWorks",
@@ -45,8 +45,8 @@ const initialProjects = [
         "title": "Multi-Color Rugged Pokémon Deck Box",
         "category": "Mechanical Design & 3D Printing",
         "images": [
-            "assets/projects/multi-color-rugged-pok-mon-deck-box-1786970402444-1.png",
-            "assets/projects/multi-color-rugged-pok-mon-deck-box-1786970405999-2.png"
+            "assets/projects/multi-color-rugged-pok-mon-deck-box-1786970405999-2.png",
+            "assets/projects/multi-color-rugged-pok-mon-deck-box-1786970402444-1.png"
         ],
         "description": "Engineered and optimized a rugged, multi-color storage case designed specifically for Pokémon trading cards. The mechanical assembly, including the secure snap-fit latches and structural hinges, was parametrically modeled in SolidWorks. The design features an embedded Pikachu face integrated directly into the lid's geometry.\n\nTo prepare for manufacturing, the CAD was imported into Bambu Studio and configured for a seamless 4-color FDM print using generic PLA. The model was sliced at a 0.20mm layer height with a 0.4mm nozzle, ensuring optimal surface quality and precise mechanical clearances for the moving parts right off the build plate, eliminating the need for post-processing or manual painting.",
         "tags": [
@@ -88,7 +88,7 @@ const initialProjects = [
             "assets/projects/iot-smart-pill-dispenser-1786971698269-4.webp",
             "assets/projects/iot-smart-pill-dispenser-1786971701145-5.webp"
         ],
-        "description": "Engineered the mechanical architecture and functional enclosure for a Wi-Fi-enabled Smart Pill Dispenser designed to enhance complex medication management. The core mechanical challenge involved integrating a precision weight scale (load cell) into the housing to guarantee highly accurate, real-time dosage measurements.\n\nThe product design features seamless internal mounting for wireless connectivity hardware and custom light guides for LED arrays, providing users with clear visual feedback on pill counts and system status. Developed using advanced parametric CAD software, the final deliverable represents a fully detailed, professional, and manufacturing-ready electronic housing ready for healthcare and pharmacy applications.",
+        "description": "Engineered the mechanical architecture and functional enclosure for a wireless Smart Pill Dispenser designed to enhance complex medication management. The core mechanical challenge involved integrating a precision weight scale (load cell) into the housing to track how many pills remain in real time.\n\nThe product design features seamless internal mounting for wireless connectivity hardware and custom light guides for LED arrays, providing users with clear visual feedback on pill counts and system status. Developed using advanced parametric CAD software, the final deliverable represents a fully detailed, professional, and manufacturing-ready electronic housing ready for healthcare and pharmacy applications.",
         "tags": [
             "CAD",
             "IoT",
@@ -103,9 +103,9 @@ const initialProjects = [
         "title": "Custom 3D Printer Architecture & Design",
         "category": "Machine Design & Product Engineering",
         "images": [
-            "assets/projects/custom-3d-printer-architecture-design-1786972656211-1.png",
+            "assets/projects/custom-3d-printer-architecture-design-1786972663894-3.png",
             "assets/projects/custom-3d-printer-architecture-design-1786972660521-2.png",
-            "assets/projects/custom-3d-printer-architecture-design-1786972663894-3.png"
+            "assets/projects/custom-3d-printer-architecture-design-1786972656211-1.png"
         ],
         "description": "Executed the end-to-end mechanical design and product architecture for a custom 3D printer, balancing aesthetic appeal with high-precision manufacturing feasibility. The development process transitioned from initial conceptual hand-sketches into rigorous 2D technical drawings, establishing strict dimensional specifications, part details, and assembly layouts to ensure seamless component integration.\n\nUsing advanced parametric CAD, the technical data was transformed into a comprehensive 3D digital twin. This detailed model captured the robust structural frame, moving kinematic components, and user interface housing, allowing for extensive virtual testing and refinement. Key design achievements include an ergonomic, compact footprint that minimizes vibration for high-precision extrusion, and a modular architecture strategy to streamline final assembly, routine maintenance, and future hardware upgrades.",
         "tags": [
@@ -125,7 +125,7 @@ const initialProjects = [
             "assets/projects/structural-fea-of-naca-0012-airfoil-wing-section-1786973612746-1.png",
             "assets/projects/structural-fea-of-naca-0012-airfoil-wing-section-1786973617612-2.png"
         ],
-        "description": "Executed a static structural Finite Element Analysis (FEA) on a lightweight aircraft wing section based on the NACA 0012 airfoil profile. The internal architecture features a multi-rib and spar assembly with engineered lightening holes to optimize the strength-to-weight ratio.The simulation evaluated the structural integrity of the wing under simulated aerodynamic lift loads. Von Mises stress distribution analysis revealed that the peak stresses (3.52 x 10^7 N/m^2) remained well below the material's yield strength ($2.80 \\times 10^8 \\text{ N/m}^2$). The subsequent Factor of Safety (FOS) plot confirmed a minimum FOS of 7.9, validating that the internal rib structure successfully distributes the load while maintaining significant structural redundancy.",
+        "description": "Executed a static structural Finite Element Analysis (FEA) on a lightweight aircraft wing section based on the NACA 0012 airfoil profile. The internal architecture features a multi-rib and spar assembly with engineered lightening holes to optimize the strength-to-weight ratio.\n\nThe simulation evaluated the structural integrity of the wing under simulated aerodynamic lift loads. Von Mises stress distribution analysis revealed that the peak stresses (3.52 × 10⁷ N/m²) remained well below the material's yield strength (2.80 × 10⁸ N/m²). The subsequent Factor of Safety (FOS) plot confirmed a minimum FOS of 7.9, validating that the internal rib structure successfully distributes the load while maintaining significant structural redundancy.",
         "tags": [
             "SolidWorks Simulation",
             "FEA",
@@ -140,9 +140,9 @@ const initialProjects = [
         "title": "Commercial Concession Packaging Suite",
         "category": "Product Design & 3D Rendering",
         "images": [
-            "assets/projects/commercial-concession-packaging-suite-1786974079530-1.png",
-            "assets/projects/commercial-concession-packaging-suite-1786974084082-2.png",
             "assets/projects/commercial-concession-packaging-suite-1786974089267-3.png",
+            "assets/projects/commercial-concession-packaging-suite-1786974084082-2.png",
+            "assets/projects/commercial-concession-packaging-suite-1786974079530-1.png",
             "assets/projects/commercial-concession-packaging-suite-1786974096212-4.png"
         ],
         "description": "Engineered and visualized a comprehensive suite of commercial concession packaging, including modular food trays, popcorn containers, and various beverage cups. The development cycle began with extensive market research to analyze existing product ergonomics, material constraints, and functional features. Initial hand-sketched concepts were evaluated and iteratively refined to establish optimal dimensions and user-friendly handling.\n\nFollowing the conceptual phase, precise technical drawings were generated to define strict manufacturing parameters and material specifications. The finalized designs were then translated into accurate 3D parametric models using SolidWorks. To complete the presentation, the assemblies were imported into KeyShot, where photorealistic textures, dynamic studio lighting, and varied brand identities—ranging from modern minimalist themes to classic cinema aesthetics—were applied to visualize the final manufactured products.",
@@ -201,8 +201,8 @@ let projects = initialProjects;
 
 const initialAboutData = {
     "subtitle": "About Atif",
-    "title": "The Engineer Behind the Brand",
-    "desc": "Based in Lahore, Pakistan, Atif Engineering Solutions brings professional corporate rigor to the freelance world. With 6 years of experience and 100+ projects delivered worldwide, we specialize in high-stakes mechanical engineering.\n\nOur services span from initial CAD design to advanced simulations (CFD/FEA) and manufacturing drawings for injection molding and 3D printing.",
+    "title": "Practical Design. Clear Files.",
+    "desc": "I'm Atif, a mechatronics and control engineer (UET Lahore) based in Lahore, Pakistan. For 6+ years I've designed products, enclosures and machines for industry, freelance and local clients. As the only CAD engineer at my previous company, I took its Upwork account from $0 to Top Rated, handling projects from first client contact to finished product.\n\nSolidWorks is my main tool. I also use ANSYS for simulation, Fusion 360 for CAD, and Blender for renders and mesh work. You get editable CAD, STEP or STL files, and clear drawings.",
     "image": "assets/about/about-profile.png"
 };
 
