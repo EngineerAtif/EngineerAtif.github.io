@@ -218,7 +218,7 @@ const initialAboutData = {
     "subtitle": "About Atif",
     "title": "One engineer, from first sketch to final file",
     "desc": "I'm Atif Abbas, a mechatronics and control engineer (UET Lahore) based in Lahore, Pakistan. For more than 6 years I've designed products, enclosures and machines for industry, freelance and local clients. As the only CAD engineer at my previous company, I took its Upwork account from $0 to Top Rated.\n\nSolidWorks is my main tool. I use ANSYS for simulation, and Blender for mesh work and scenes. You get editable CAD, STEP or STL files, and clear drawings.",
-    "image": ""
+    "image": "assets/about/atif-abbas.webp"
 };
 
 let aboutData = initialAboutData;
