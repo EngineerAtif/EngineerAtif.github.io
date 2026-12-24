@@ -43,7 +43,6 @@ const initialProjects = [
         "category": "Machine design",
         "images": [
             "assets/projects/custom-3d-printer-architecture-design-1786972663894-3.web.webp",
-            "assets/projects/custom-3d-printer-architecture-design-1786972660521-2.web.webp",
             "assets/projects/custom-3d-printer-architecture-design-1786972656211-1.web.webp"
         ],
         "description": "Full mechanical design of a custom 3D printer, from hand sketch to 2D drawings to a complete SolidWorks assembly.\n\nThe model covers the frame, the moving axes and the interface housing. The layout is compact and modular, so assembly, maintenance and later upgrades stay simple.",
@@ -51,6 +50,25 @@ const initialProjects = [
             "SolidWorks",
             "Machine Design",
             "Drawings"
+        ],
+        "videoUrl": ""
+    },
+    {
+        "id": 1798160000004,
+        "title": "Orbit planetary gear organizer",
+        "category": "3D printed product",
+        "images": [
+            "assets/projects/orbit-exploded.webp",
+            "assets/projects/orbit-gears.webp",
+            "assets/projects/orbit-hero.webp",
+            "assets/projects/orbit-print-plan.webp"
+        ],
+        "description": "Spin the centre cup and five more cups roll around it on planetary gears.\n\nSeven printed parts, 154 mm wide, with 0.4 mm gear backlash and a 0.3 mm gap at the centre snap joint. No supports, glue, screws or magnets. The set includes a small fit test to print first. Slicer estimate on a Bambu A1: about 17 hours and 377 g. Pictures are renders and slicer previews. CAD work was AI-assisted.",
+        "tags": [
+            "Blender",
+            "3D Printing",
+            "Mechanism",
+            "Multicolour"
         ],
         "videoUrl": ""
     },
@@ -121,6 +139,25 @@ const initialProjects = [
         "videoUrl": ""
     },
     {
+        "id": 1798160000005,
+        "title": "Love Vault combination lock box",
+        "category": "3D printed product",
+        "images": [
+            "assets/projects/love-vault-lock.webp",
+            "assets/projects/love-vault-open.webp",
+            "assets/projects/love-vault-parts.webp",
+            "assets/projects/love-vault-print-plan.webp"
+        ],
+        "description": "A gift box with a 4-digit lock made entirely from printed parts.\n\nAll four wheels must line up before the slider moves, and the owner can change the code later. Clearances are 0.35 mm on the lock pin and number rings and 0.4 mm around the lid. No supports, glue, screws, springs or magnets. Slicer estimate on a Bambu A1: about 5.2 hours and 136 g. Pictures are renders and slicer previews. CAD work was AI-assisted.",
+        "tags": [
+            "Blender",
+            "3D Printing",
+            "Mechanism",
+            "Multicolour"
+        ],
+        "videoUrl": ""
+    },
+    {
         "id": 1798160000003,
         "title": "Low-poly town and desert sets",
         "category": "Blender environments",
@@ -134,6 +171,24 @@ const initialProjects = [
             "Blender",
             "Low Poly",
             "Animation"
+        ],
+        "videoUrl": ""
+    },
+    {
+        "id": 1798160000006,
+        "title": "Dragon Lair dice tower",
+        "category": "3D printed product",
+        "images": [
+            "assets/projects/dragon-lair-hero.webp",
+            "assets/projects/dragon-lair-parts.webp",
+            "assets/projects/dragon-lair-print-plan.webp"
+        ],
+        "description": "Dice drop into the tower, tumble down two ramps and roll out through the dragon's mouth.\n\nMade for dice up to about 22 mm. In a physics simulation, 42 of 42 dice rolled out. The tower lifts out of the tray, and everything prints without supports, screws or magnets. Slicer estimate on a Bambu A1: about 16 hours and 391 g. Pictures are renders and slicer previews. CAD work was AI-assisted.",
+        "tags": [
+            "Blender",
+            "3D Printing",
+            "Character",
+            "Multicolour"
         ],
         "videoUrl": ""
     },
