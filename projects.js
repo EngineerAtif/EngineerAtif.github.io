@@ -1,174 +1,210 @@
 const initialProjects = [
     {
-        "id": 1780373717034,
-        "title": "Minimalist LED Acrylic Pendant Enclosure Design",
-        "category": "Product Design ",
+        "id": 1798160000001,
+        "title": "Lotus twist-open gift box",
+        "category": "3D printed product",
         "images": [
-            "assets/projects/minimalist-led-acrylic-pendant-enclosure-design-1780373696380-1.png",
-            "assets/projects/minimalist-led-acrylic-pendant-enclosure-design-1780373703234-2.png",
-            "assets/projects/minimalist-led-acrylic-pendant-enclosure-design-1780373707747-3.png",
-            "assets/projects/minimalist-led-acrylic-pendant-enclosure-design-1780373712699-4.png"
+            "assets/projects/lotus-blender.webp",
+            "assets/projects/lotus-xray.webp",
+            "assets/projects/lotus-mesh.webp",
+            "assets/projects/lotus-bambu-studio.webp"
         ],
-        "description": "Designed a premium, ultra-compact enclosure for an illuminated acrylic car mirror pendant within a strict 20mm height constraint. Optimized the internal space to seamlessly package a LiPo battery, Type-C charging port, tactile button, and LED light array. Engineered a precision 6mm slot to maximize the edge-lighting \"pipe\" effect into the acrylic plate. Modeled with strict tolerances and wall thicknesses optimized for SLA/FDM 3D printing to ensure a high-quality, functional first physical prototype. Delivered STEP & STL files.",
+        "description": "Turn the pot about three quarters of a turn and six petals fold out while the tray rises.\n\nIt is designed for multicolour FDM printing without supports, glue, screws or magnets. The Bambu Studio 3MF has 4 colours assigned across 4 plates, with separate STL files for every part. Clearances are 0.35 mm on the lift screw, 0.2 mm on the snap hinges and 0.3 mm on the turning ring. CAD work was AI-assisted.",
         "tags": [
-            "Mechanical Design",
-            "SolidWorks",
-            "3D Prototyping",
-            "Consumer Electronics Packaging",
-            "Enclosure Design"
-        ],
-        "videoUrl": ""
-    },
-    {
-        "id": 1786970408565,
-        "title": "Multi-Color Rugged Pokémon Deck Box",
-        "category": "Mechanical Design & 3D Printing",
-        "images": [
-            "assets/projects/multi-color-rugged-pok-mon-deck-box-1786970405999-2.png",
-            "assets/projects/multi-color-rugged-pok-mon-deck-box-1786970402444-1.png"
-        ],
-        "description": "Engineered and optimized a rugged, multi-color storage case designed specifically for Pokémon trading cards. The mechanical assembly, including the secure snap-fit latches and structural hinges, was parametrically modeled in SolidWorks. The design features an embedded Pikachu face integrated directly into the lid's geometry.\n\nTo prepare for manufacturing, the CAD was imported into Bambu Studio and configured for a seamless 4-color FDM print using generic PLA. The model was sliced at a 0.20mm layer height with a 0.4mm nozzle, ensuring optimal surface quality and precise mechanical clearances for the moving parts right off the build plate, eliminating the need for post-processing or manual painting.",
-        "tags": [
-            "SolidWorks",
+            "Blender",
+            "3D Printing",
             "Bambu Studio",
-            "FDM",
-            "Multi-Color Printing",
-            "CAD"
+            "Multicolour"
         ],
         "videoUrl": ""
     },
     {
-        "id": 1786971280392,
-        "title": "Custom Tippmann 12 Air Gun Components & Hopper",
-        "category": "Mechanical Design & Prototyping",
+        "id": 1798160000002,
+        "title": "ESP32 smart sensor enclosure",
+        "category": "Electronics enclosure",
         "images": [
-            "assets/projects/custom-tippmann-12-air-gun-components-hopper-1786971271356-1.png",
-            "assets/projects/custom-tippmann-12-air-gun-components-hopper-1786971274316-2.png",
-            "assets/projects/custom-tippmann-12-air-gun-components-hopper-1786971277495-3.png"
+            "assets/projects/sensor-solidworks-exploded.webp",
+            "assets/projects/sensor-solidworks-open.webp",
+            "assets/projects/sensor-drawing.webp",
+            "assets/projects/sensor-solidworks-assembled.webp"
         ],
-        "description": "Engineered a custom suite of 3D-printable upgrade components for the Tippmann 12 air gun, including a coffin-style ball hopper, a threaded barrel, and a retention barrel nut. Designed parametrically in SolidWorks, the hopper features optimized internal ramp angles for reliable, jam-free gravity feeding alongside integrated hinge mechanics for the lid assembly.\n\nThe barrel and nut assemblies incorporate precision-modeled custom threads with calculated tolerances to compensate for FDM material shrinkage, ensuring a secure physical fit right off the printer. Structural fluting and ergonomic chamfers were applied to the barrel nut to improve manual grip while maximizing strength against radial expansion and hoop stress.",
+        "description": "A wall-mount housing for an ESP32-C3 board and a temperature sensor. This is the model you can pull apart at the top of the page.\n\nA divider and separate vents help keep the board's heat away from the sensor. The two-part shell has 2 mm walls, a recessed USB-C opening, a light pipe for the status LED, posts that hold the board without screws, and four hidden M2.5 screws from the back. Checked for interference in SolidWorks. Personal concept project, AI-assisted CAD, not test-printed yet.",
         "tags": [
             "SolidWorks",
             "3D Printing",
-            "Tactical Gear",
-            "CAD",
-            "Thread Design"
-        ],
-        "videoUrl": ""
-    },
-    {
-        "id": 1786971704474,
-        "title": "IoT Smart Pill Dispenser",
-        "category": "Product Design & Electronic Enclosures",
-        "images": [
-            "assets/projects/iot-smart-pill-dispenser-1786971691564-1.webp",
-            "assets/projects/iot-smart-pill-dispenser-1786971694008-2.webp",
-            "assets/projects/iot-smart-pill-dispenser-1786971696231-3.webp",
-            "assets/projects/iot-smart-pill-dispenser-1786971698269-4.webp",
-            "assets/projects/iot-smart-pill-dispenser-1786971701145-5.webp"
-        ],
-        "description": "Engineered the mechanical architecture and functional enclosure for a wireless Smart Pill Dispenser designed to enhance complex medication management. The core mechanical challenge involved integrating a precision weight scale (load cell) into the housing to track how many pills remain in real time.\n\nThe product design features seamless internal mounting for wireless connectivity hardware and custom light guides for LED arrays, providing users with clear visual feedback on pill counts and system status. Developed using advanced parametric CAD software, the final deliverable represents a fully detailed, professional, and manufacturing-ready electronic housing ready for healthcare and pharmacy applications.",
-        "tags": [
-            "CAD",
-            "IoT",
-            "Hardware Integration",
-            "SolidWorks",
-            "Smart Device"
+            "Enclosure",
+            "Drawings"
         ],
         "videoUrl": ""
     },
     {
         "id": 1786972667728,
-        "title": "Custom 3D Printer Architecture & Design",
-        "category": "Machine Design & Product Engineering",
+        "title": "Custom 3D printer",
+        "category": "Machine design",
         "images": [
-            "assets/projects/custom-3d-printer-architecture-design-1786972663894-3.png",
-            "assets/projects/custom-3d-printer-architecture-design-1786972660521-2.png",
-            "assets/projects/custom-3d-printer-architecture-design-1786972656211-1.png"
+            "assets/projects/custom-3d-printer-architecture-design-1786972663894-3.web.webp",
+            "assets/projects/custom-3d-printer-architecture-design-1786972660521-2.web.webp",
+            "assets/projects/custom-3d-printer-architecture-design-1786972656211-1.web.webp"
         ],
-        "description": "Executed the end-to-end mechanical design and product architecture for a custom 3D printer, balancing aesthetic appeal with high-precision manufacturing feasibility. The development process transitioned from initial conceptual hand-sketches into rigorous 2D technical drawings, establishing strict dimensional specifications, part details, and assembly layouts to ensure seamless component integration.\n\nUsing advanced parametric CAD, the technical data was transformed into a comprehensive 3D digital twin. This detailed model captured the robust structural frame, moving kinematic components, and user interface housing, allowing for extensive virtual testing and refinement. Key design achievements include an ergonomic, compact footprint that minimizes vibration for high-precision extrusion, and a modular architecture strategy to streamline final assembly, routine maintenance, and future hardware upgrades.",
-        "tags": [
-            "CAD",
-            "Machine Design",
-            "2D Technical Drawings",
-            "Prototyping",
-            "Modular Assembly"
-        ],
-        "videoUrl": ""
-    },
-    {
-        "id": 1786973622097,
-        "title": "Structural FEA of NACA 0012 Airfoil Wing Section",
-        "category": "FEA & Structural Analysis",
-        "images": [
-            "assets/projects/structural-fea-of-naca-0012-airfoil-wing-section-1786973612746-1.png",
-            "assets/projects/structural-fea-of-naca-0012-airfoil-wing-section-1786973617612-2.png"
-        ],
-        "description": "Executed a static structural Finite Element Analysis (FEA) on a lightweight aircraft wing section based on the NACA 0012 airfoil profile. The internal architecture features a multi-rib and spar assembly with engineered lightening holes to optimize the strength-to-weight ratio.\n\nThe simulation evaluated the structural integrity of the wing under simulated aerodynamic lift loads. Von Mises stress distribution analysis revealed that the peak stresses (3.52 × 10⁷ N/m²) remained well below the material's yield strength (2.80 × 10⁸ N/m²). The subsequent Factor of Safety (FOS) plot confirmed a minimum FOS of 7.9, validating that the internal rib structure successfully distributes the load while maintaining significant structural redundancy.",
-        "tags": [
-            "SolidWorks Simulation",
-            "FEA",
-            "Aerospace Design",
-            "Stress Analysis",
-            "Light-weighting"
-        ],
-        "videoUrl": ""
-    },
-    {
-        "id": 1786974103171,
-        "title": "Commercial Concession Packaging Suite",
-        "category": "Product Design & 3D Rendering",
-        "images": [
-            "assets/projects/commercial-concession-packaging-suite-1786974089267-3.png",
-            "assets/projects/commercial-concession-packaging-suite-1786974084082-2.png",
-            "assets/projects/commercial-concession-packaging-suite-1786974079530-1.png",
-            "assets/projects/commercial-concession-packaging-suite-1786974096212-4.png"
-        ],
-        "description": "Engineered and visualized a comprehensive suite of commercial concession packaging, including modular food trays, popcorn containers, and various beverage cups. The development cycle began with extensive market research to analyze existing product ergonomics, material constraints, and functional features. Initial hand-sketched concepts were evaluated and iteratively refined to establish optimal dimensions and user-friendly handling.\n\nFollowing the conceptual phase, precise technical drawings were generated to define strict manufacturing parameters and material specifications. The finalized designs were then translated into accurate 3D parametric models using SolidWorks. To complete the presentation, the assemblies were imported into KeyShot, where photorealistic textures, dynamic studio lighting, and varied brand identities—ranging from modern minimalist themes to classic cinema aesthetics—were applied to visualize the final manufactured products.",
+        "description": "Full mechanical design of a custom 3D printer, from hand sketch to 2D drawings to a complete SolidWorks assembly.\n\nThe model covers the frame, the moving axes and the interface housing. The layout is compact and modular, so assembly, maintenance and later upgrades stay simple.",
         "tags": [
             "SolidWorks",
-            "KeyShot",
-            "Packaging Design",
-            "Product Rendering",
-            "Technical Drawings"
+            "Machine Design",
+            "Drawings"
+        ],
+        "videoUrl": ""
+    },
+    {
+        "id": 1780373717034,
+        "title": "LED acrylic pendant enclosure",
+        "category": "Electronics enclosure",
+        "images": [
+            "assets/projects/minimalist-led-acrylic-pendant-enclosure-design-1780373707747-3.web.webp",
+            "assets/projects/minimalist-led-acrylic-pendant-enclosure-design-1780373712699-4.web.webp"
+        ],
+        "description": "An enclosure for a lit acrylic car-mirror pendant, held to a strict 20 mm height.\n\nIt packs in a LiPo battery, USB-C charging port, push button and LED strip. A 6 mm slot pipes the light into the acrylic plate. Wall thicknesses and tolerances suit SLA or FDM printing. Delivered as STEP and STL.",
+        "tags": [
+            "SolidWorks",
+            "3D Printing",
+            "Enclosure"
+        ],
+        "videoUrl": ""
+    },
+    {
+        "id": 1786971280392,
+        "title": "Tippmann 12 hopper, barrel and nut",
+        "category": "3D printed parts",
+        "images": [
+            "assets/projects/custom-tippmann-12-air-gun-components-hopper-1786971271356-1.web.webp",
+            "assets/projects/custom-tippmann-12-air-gun-components-hopper-1786971274316-2.web.webp",
+            "assets/projects/custom-tippmann-12-air-gun-components-hopper-1786971277495-3.web.webp"
+        ],
+        "description": "Printable upgrade parts for the Tippmann 12: a ball hopper, a threaded barrel and a retaining nut.\n\nThe hopper has internal ramps for steady gravity feeding and a hinged lid. The threads include clearance for FDM shrinkage, and the nut is fluted for grip.",
+        "tags": [
+            "SolidWorks",
+            "3D Printing",
+            "Threads"
         ],
         "videoUrl": ""
     },
     {
         "id": 1789243559354,
-        "title": "CFD Thermal Analysis of Shell & Tube Heat Exchanger",
-        "category": "CFD Analysis & Thermal Engineering",
+        "title": "Shell and tube heat exchanger CFD",
+        "category": "Simulation",
         "images": [
-            "assets/projects/cfd-thermal-analysis-of-shell-tube-heat-exchanger-1789243551688-1.jfif",
-            "assets/projects/cfd-thermal-analysis-of-shell-tube-heat-exchanger-1789243554146-2.jfif",
-            "assets/projects/cfd-thermal-analysis-of-shell-tube-heat-exchanger-1789243556751-3.jfif"
+            "assets/projects/cfd-thermal-analysis-of-shell-tube-heat-exchanger-1789243551688-1.web.webp",
+            "assets/projects/cfd-thermal-analysis-of-shell-tube-heat-exchanger-1789243554146-2.web.webp",
+            "assets/projects/cfd-thermal-analysis-of-shell-tube-heat-exchanger-1789243556751-3.web.webp"
         ],
-        "description": "Conducted a comprehensive Computational Fluid Dynamics (CFD) simulation on a Shell and Tube Heat Exchanger featuring 8 inner tubes. The shell dimensions were defined as 900mm in length and 150mm in diameter. The primary objective of this specific case study was to evaluate the impact of large baffle spacing on flow dead zones and overall heat transfer efficiency. The geometry was prepared in SpaceClaim, utilizing the \"Share Topology\" feature to ensure seamless mesh continuity.\n\nThe simulation physics were configured in ANSYS Fluent with the Energy equation enabled and the viscous model set to k-omega SST. Material properties were assigned using liquid water for the fluid domains and copper for the solid tubes. To accurately capture the conjugate heat transfer, Coupled Wall interfaces were established between the fluid volumes and the solid tube structures. The boundary conditions were strictly defined: a hot inlet flowing at 1.5 m/s at 350 K, a cold inlet flowing at 1.0 m/s at 300 K, and all outlets set to 0 Pa gauge pressure.\n\nThe post-processed velocity plots indicated a maximum velocity peak of 1.77 m/s at the nozzle entry and exit regions. Crucially, the analysis revealed significant flow recirculation and \"dead zones\" directly behind the baffles as a consequence of the large spacing configuration. Furthermore, the resulting temperature and pressure contours verified the expected pressure drop across the shell side and successfully validated the conductive heat transfer from the hot tube-side fluid to the cold shell-side fluid.",
+        "description": "CFD study of how wide baffle spacing affects dead zones and heat transfer in an 8-tube exchanger, 900 mm long and 150 mm in diameter.\n\nSet up in ANSYS Fluent with k-omega SST and coupled walls: water at 1.5 m/s and 350 K on the hot side, 1.0 m/s and 300 K on the cold side, copper tubes. Velocity peaked at 1.77 m/s at the nozzles, with clear recirculation behind the baffles caused by the wide spacing.",
         "tags": [
             "ANSYS Fluent",
-            "Heat Transfer",
-            "SpaceClaim",
-            "k-omega SST",
-            "Thermal Simulation"
+            "CFD",
+            "Simulation"
+        ],
+        "videoUrl": ""
+    },
+    {
+        "id": 1786973622097,
+        "title": "NACA 0012 wing section FEA",
+        "category": "Simulation",
+        "images": [
+            "assets/projects/structural-fea-of-naca-0012-airfoil-wing-section-1786973612746-1.web.webp",
+            "assets/projects/structural-fea-of-naca-0012-airfoil-wing-section-1786973617612-2.web.webp"
+        ],
+        "description": "Static stress analysis of a light wing section with ribs, spars and lightening holes.\n\nPeak von Mises stress was 35.2 MPa against a yield strength of 280 MPa, which gives a minimum safety factor of 7.9 under the simulated lift load.",
+        "tags": [
+            "SolidWorks",
+            "FEA",
+            "Simulation"
+        ],
+        "videoUrl": ""
+    },
+    {
+        "id": 1798160000003,
+        "title": "Low-poly town and desert sets",
+        "category": "Blender environments",
+        "images": [
+            "assets/projects/town-blender.webp",
+            "assets/projects/desert-blender.webp",
+            "assets/projects/town-mesh.webp"
+        ],
+        "description": "Two stylised environments built for short animated videos.\n\nThe town is a night street with a fuel station, garage, shops and skyline, about 250,000 triangles. The desert has a road and railway through red canyons, about 86,000 triangles. Each scene has four animated cameras, so new shots can come from the same set. Built with AI assistance and some CC0 assets.",
+        "tags": [
+            "Blender",
+            "Low Poly",
+            "Animation"
+        ],
+        "videoUrl": ""
+    },
+    {
+        "id": 1786970408565,
+        "title": "Multicolour card deck box",
+        "category": "3D printed product",
+        "images": [
+            "assets/projects/multi-color-rugged-pok-mon-deck-box-1786970405999-2.web.webp",
+            "assets/projects/multi-color-rugged-pok-mon-deck-box-1786970402444-1.web.webp"
+        ],
+        "description": "A rugged storage case for trading cards with snap-fit latches and printed hinges.\n\nModelled in SolidWorks, then set up in Bambu Studio for a 4-colour PLA print at 0.20 mm layers with a 0.4 mm nozzle. The colours are built into the print, so nothing needs painting.",
+        "tags": [
+            "SolidWorks",
+            "3D Printing",
+            "Bambu Studio",
+            "Multicolour"
         ],
         "videoUrl": ""
     },
     {
         "id": 1789243882839,
-        "title": "3D-Printed VR Shotgun Stock for Oculus Quest",
-        "category": "VR Accessories & Product Design",
+        "title": "VR shotgun stock for Oculus Quest",
+        "category": "3D printed product",
         "images": [
-            "assets/projects/3d-printed-vr-shotgun-stock-for-oculus-quest-1789244111796-1.jpg",
-            "assets/projects/3d-printed-vr-shotgun-stock-for-oculus-quest-1789244115026-2.jpg",
-            "assets/projects/3d-printed-vr-shotgun-stock-for-oculus-quest-1789244117395-3.jpg"
+            "assets/projects/3d-printed-vr-shotgun-stock-for-oculus-quest-1789244111796-1.web.webp",
+            "assets/projects/3d-printed-vr-shotgun-stock-for-oculus-quest-1789244117395-3.web.webp",
+            "assets/projects/3d-printed-vr-shotgun-stock-for-oculus-quest-1789244115026-2.web.webp"
         ],
-        "description": "Engineered a custom, 3D-printable shotgun stock accessory designed to integrate seamlessly with Oculus Quest VR controllers. Modeled parametrically in SolidWorks, the design features a dedicated docking cradle that securely mounts the controller without obstructing the infrared tracking ring, ensuring zero loss of tracking fidelity during high-intensity virtual reality gameplay.\n\nThe mechanical assembly was designed with user immersion and tactile feedback in mind. It includes a ribbed pump-action forend, a textured ergonomic pistol grip, and a specialized flash hider aesthetic at the barrel tip. The entire assembly was optimized for FDM 3D printing, focusing on structural rigidity and lightweight handling to prevent fatigue during extended VR sessions.",
+        "description": "A printable stock that holds an Oculus Quest controller without blocking its tracking ring.\n\nIt has a pump-action forend, a textured grip and a docking cradle for the controller. The parts are split and shaped for FDM printing and kept light for long sessions.",
         "tags": [
             "SolidWorks",
             "3D Printing",
-            "VR Hardware",
-            "Gaming Peripherals",
-            "Ergonomics"
+            "Drawings"
+        ],
+        "videoUrl": ""
+    },
+    {
+        "id": 1786971704474,
+        "title": "IoT smart pill dispenser",
+        "category": "Product design",
+        "images": [
+            "assets/projects/iot-smart-pill-dispenser-1786971698269-4.web.webp",
+            "assets/projects/iot-smart-pill-dispenser-1786971701145-5.web.webp",
+            "assets/projects/iot-smart-pill-dispenser-1786971696231-3.web.webp",
+            "assets/projects/iot-smart-pill-dispenser-1786971694008-2.web.webp",
+            "assets/projects/iot-smart-pill-dispenser-1786971691564-1.web.webp"
+        ],
+        "description": "A wireless pill bottle that weighs its contents to track how many pills remain.\n\nThe housing holds a load cell, the wireless board and light guides for the status LEDs. The set includes the exploded assembly, manufacturing drawings and the board layout.",
+        "tags": [
+            "SolidWorks",
+            "Enclosure",
+            "Drawings"
+        ],
+        "videoUrl": ""
+    },
+    {
+        "id": 1786974103171,
+        "title": "Concession packaging range",
+        "category": "Product design",
+        "images": [
+            "assets/projects/commercial-concession-packaging-suite-1786974089267-3.web.webp",
+            "assets/projects/commercial-concession-packaging-suite-1786974084082-2.web.webp",
+            "assets/projects/commercial-concession-packaging-suite-1786974079530-1.web.webp",
+            "assets/projects/commercial-concession-packaging-suite-1786974096212-4.web.webp"
+        ],
+        "description": "Food trays, popcorn boxes and drinks cups designed as one matching range.\n\nHand sketches became dimensioned drawings, then SolidWorks models. The brand variations were rendered in KeyShot.",
+        "tags": [
+            "SolidWorks",
+            "KeyShot",
+            "Drawings"
         ],
         "videoUrl": ""
     }
@@ -180,9 +216,9 @@ let projects = initialProjects;
 
 const initialAboutData = {
     "subtitle": "About Atif",
-    "title": "Practical Design. Clear Files.",
-    "desc": "I'm Atif, a mechatronics and control engineer (UET Lahore) based in Lahore, Pakistan. For 6+ years I've designed products, enclosures and machines for industry, freelance and local clients. As the only CAD engineer at my previous company, I took its Upwork account from $0 to Top Rated, handling projects from first client contact to finished product.\n\nSolidWorks is my main tool. I also use ANSYS for simulation, Fusion 360 for CAD, and Blender for renders and mesh work. You get editable CAD, STEP or STL files, and clear drawings.",
-    "image": "assets/about/about-profile.png"
+    "title": "One engineer, from first sketch to final file",
+    "desc": "I'm Atif Abbas, a mechatronics and control engineer (UET Lahore) based in Lahore, Pakistan. For more than 6 years I've designed products, enclosures and machines for industry, freelance and local clients. As the only CAD engineer at my previous company, I took its Upwork account from $0 to Top Rated.\n\nSolidWorks is my main tool. I use ANSYS for simulation, and Blender for mesh work and scenes. You get editable CAD, STEP or STL files, and clear drawings.",
+    "image": ""
 };
 
 let aboutData = initialAboutData;

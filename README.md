@@ -1,33 +1,13 @@
-# Atif Abbas Portfolio - Deployment Guide
+# Atifact: portfolio of Atif Abbas
 
-This portfolio is designed to be a high-end "Design Agency" style website. It is ready for deployment on GitHub and Vercel.
+Static site, deployed by Vercel from `main`.
 
-## 🚀 How to Deploy
+- `index.html`, `style.css`, `app.js`: the page
+- `projects.js`: projects and About text (also edited by `/admin.html`)
+- `viewer.js`: bundled three.js viewer for `assets/model/sensor.glb`
+- `assets/brand/`: logo files. `mark.svg` for light backgrounds, `mark-light.svg` for dark, `avatar.png` for profiles, `social.png` for link previews
+- Contact form: Formspree, delivered to Gmail
 
-1. **Create a GitHub Repository**: Upload all these files (`index.html`, `admin.html`, `style.css`, `app.js`, `projects.js`, etc.) to a new repo.
-2. **Connect to Vercel**:
-   - Go to [Vercel.com](https://vercel.com).
-   - Click **"New Project"**.
-   - Import your GitHub repository.
-   - Vercel will automatically detect the static site and deploy it.
+**Add a profile photo:** set `image` in `initialAboutData` (or use the admin page). The About section shows it automatically.
 
-## 🛠️ How to Update Projects
-
-1. Open your live website and go to `/admin.html` (e.g., `atif-abbas.vercel.app/admin.html`).
-2. Log in with your admin password.
-3. Add your new project details (Image URL, Title, Description).
-4. Click **"Add to Portfolio"**. You will see it update immediately on your local browser.
-5. To make it permanent for everyone:
-   - Scroll down to the **"Deploy Updates to GitHub"** section.
-   - Click **"Copy Code"**.
-   - Go to your `projects.js` file on GitHub, click Edit, and paste the code.
-   - Commit changes. Vercel will rebuild your site automatically!
-
-## 💎 Features
-- **Responsive Bento Grid**: Beautiful layout for your expertise.
-- **Glassmorphism**: Premium transparent technical cards.
-- **Micro-animations**: Intersection Observer reveals on scroll.
-- **Admin Panel**: Manage your portfolio without touching HTML code.
-
-## Upwork-safe version
-The `upwork/` folder is a separate, self-contained page with projects only and no contact details. Deploy it as its own Vercel project with **Root Directory** set to `upwork`.
+`upwork/` is a separate page with projects only and no contact details. Deploy it with Root Directory set to `upwork`.
