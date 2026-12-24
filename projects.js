@@ -19,6 +19,40 @@ const initialProjects = [
         "videoUrl": ""
     },
     {
+        "id": 1798160000007,
+        "title": "Scissor-lift library robot",
+        "category": "Robot, designed and built",
+        "images": [
+            "assets/projects/scissor-robot-cad-to-build.webp",
+            "assets/projects/scissor-robot-photo.webp",
+            "assets/projects/scissor-robot-chassis-cad.webp"
+        ],
+        "description": "A line-following robot with a scissor lift, taken from SolidWorks to a working machine.\n\nFinal-year project at UET, built by a team of four. The chassis is chain-driven, infrared sensors follow the line, and a lead screw raises the lift, which was designed to reach up to 1 m. The photos and video show our prototype under test.",
+        "tags": [
+            "SolidWorks",
+            "Machine Design",
+            "Robotics",
+            "Arduino"
+        ],
+        "videoUrl": "assets/projects/scissor-robot-line-following.mp4"
+    },
+    {
+        "id": 1786972667728,
+        "title": "Custom 3D printer",
+        "category": "Machine design",
+        "images": [
+            "assets/projects/custom-3d-printer-architecture-design-1786972663894-3.web.webp",
+            "assets/projects/custom-3d-printer-architecture-design-1786972656211-1.web.webp"
+        ],
+        "description": "Full mechanical design of a custom 3D printer, from hand sketch to 2D drawings to a complete SolidWorks assembly.\n\nThe model covers the frame, the moving axes and the interface housing. The layout is compact and modular, so assembly, maintenance and later upgrades stay simple.",
+        "tags": [
+            "SolidWorks",
+            "Machine Design",
+            "Drawings"
+        ],
+        "videoUrl": ""
+    },
+    {
         "id": 1798160000002,
         "title": "ESP32 smart sensor enclosure",
         "category": "Electronics enclosure",
@@ -33,22 +67,6 @@ const initialProjects = [
             "SolidWorks",
             "3D Printing",
             "Enclosure",
-            "Drawings"
-        ],
-        "videoUrl": ""
-    },
-    {
-        "id": 1786972667728,
-        "title": "Custom 3D printer",
-        "category": "Machine design",
-        "images": [
-            "assets/projects/custom-3d-printer-architecture-design-1786972663894-3.web.webp",
-            "assets/projects/custom-3d-printer-architecture-design-1786972656211-1.web.webp"
-        ],
-        "description": "Full mechanical design of a custom 3D printer, from hand sketch to 2D drawings to a complete SolidWorks assembly.\n\nThe model covers the frame, the moving axes and the interface housing. The layout is compact and modular, so assembly, maintenance and later upgrades stay simple.",
-        "tags": [
-            "SolidWorks",
-            "Machine Design",
             "Drawings"
         ],
         "videoUrl": ""
@@ -85,23 +103,6 @@ const initialProjects = [
             "SolidWorks",
             "3D Printing",
             "Enclosure"
-        ],
-        "videoUrl": ""
-    },
-    {
-        "id": 1786971280392,
-        "title": "Tippmann 12 hopper, barrel and nut",
-        "category": "3D printed parts",
-        "images": [
-            "assets/projects/custom-tippmann-12-air-gun-components-hopper-1786971271356-1.web.webp",
-            "assets/projects/custom-tippmann-12-air-gun-components-hopper-1786971274316-2.web.webp",
-            "assets/projects/custom-tippmann-12-air-gun-components-hopper-1786971277495-3.web.webp"
-        ],
-        "description": "Printable upgrade parts for the Tippmann 12: a ball hopper, a threaded barrel and a retaining nut.\n\nThe hopper has internal ramps for steady gravity feeding and a hinged lid. The threads include clearance for FDM shrinkage, and the nut is fluted for grip.",
-        "tags": [
-            "SolidWorks",
-            "3D Printing",
-            "Threads"
         ],
         "videoUrl": ""
     },
@@ -156,112 +157,6 @@ const initialProjects = [
             "Multicolour"
         ],
         "videoUrl": ""
-    },
-    {
-        "id": 1798160000003,
-        "title": "Low-poly town and desert sets",
-        "category": "Blender environments",
-        "images": [
-            "assets/projects/town-blender.webp",
-            "assets/projects/desert-blender.webp",
-            "assets/projects/town-mesh.webp"
-        ],
-        "description": "Two stylised environments built for short animated videos.\n\nThe town is a night street with a fuel station, garage, shops and skyline, about 250,000 triangles. The desert has a road and railway through red canyons, about 86,000 triangles. Each scene has four animated cameras, so new shots can come from the same set. Built with AI assistance and some CC0 assets.",
-        "tags": [
-            "Blender",
-            "Low Poly",
-            "Animation"
-        ],
-        "videoUrl": ""
-    },
-    {
-        "id": 1798160000006,
-        "title": "Dragon Lair dice tower",
-        "category": "3D printed product",
-        "images": [
-            "assets/projects/dragon-lair-hero.webp",
-            "assets/projects/dragon-lair-parts.webp",
-            "assets/projects/dragon-lair-print-plan.webp"
-        ],
-        "description": "Dice drop into the tower, tumble down two ramps and roll out through the dragon's mouth.\n\nMade for dice up to about 22 mm. In a physics simulation, 42 of 42 dice rolled out. The tower lifts out of the tray, and everything prints without supports, screws or magnets. Slicer estimate on a Bambu A1: about 16 hours and 391 g. Pictures are renders and slicer previews. CAD work was AI-assisted.",
-        "tags": [
-            "Blender",
-            "3D Printing",
-            "Character",
-            "Multicolour"
-        ],
-        "videoUrl": ""
-    },
-    {
-        "id": 1786970408565,
-        "title": "Multicolour card deck box",
-        "category": "3D printed product",
-        "images": [
-            "assets/projects/multi-color-rugged-pok-mon-deck-box-1786970405999-2.web.webp",
-            "assets/projects/multi-color-rugged-pok-mon-deck-box-1786970402444-1.web.webp"
-        ],
-        "description": "A rugged storage case for trading cards with snap-fit latches and printed hinges.\n\nModelled in SolidWorks, then set up in Bambu Studio for a 4-colour PLA print at 0.20 mm layers with a 0.4 mm nozzle. The colours are built into the print, so nothing needs painting.",
-        "tags": [
-            "SolidWorks",
-            "3D Printing",
-            "Bambu Studio",
-            "Multicolour"
-        ],
-        "videoUrl": ""
-    },
-    {
-        "id": 1789243882839,
-        "title": "VR shotgun stock for Oculus Quest",
-        "category": "3D printed product",
-        "images": [
-            "assets/projects/3d-printed-vr-shotgun-stock-for-oculus-quest-1789244111796-1.web.webp",
-            "assets/projects/3d-printed-vr-shotgun-stock-for-oculus-quest-1789244117395-3.web.webp",
-            "assets/projects/3d-printed-vr-shotgun-stock-for-oculus-quest-1789244115026-2.web.webp"
-        ],
-        "description": "A printable stock that holds an Oculus Quest controller without blocking its tracking ring.\n\nIt has a pump-action forend, a textured grip and a docking cradle for the controller. The parts are split and shaped for FDM printing and kept light for long sessions.",
-        "tags": [
-            "SolidWorks",
-            "3D Printing",
-            "Drawings"
-        ],
-        "videoUrl": ""
-    },
-    {
-        "id": 1786971704474,
-        "title": "IoT smart pill dispenser",
-        "category": "Product design",
-        "images": [
-            "assets/projects/iot-smart-pill-dispenser-1786971698269-4.web.webp",
-            "assets/projects/iot-smart-pill-dispenser-1786971701145-5.web.webp",
-            "assets/projects/iot-smart-pill-dispenser-1786971696231-3.web.webp",
-            "assets/projects/iot-smart-pill-dispenser-1786971694008-2.web.webp",
-            "assets/projects/iot-smart-pill-dispenser-1786971691564-1.web.webp"
-        ],
-        "description": "A wireless pill bottle that weighs its contents to track how many pills remain.\n\nThe housing holds a load cell, the wireless board and light guides for the status LEDs. The set includes the exploded assembly, manufacturing drawings and the board layout.",
-        "tags": [
-            "SolidWorks",
-            "Enclosure",
-            "Drawings"
-        ],
-        "videoUrl": ""
-    },
-    {
-        "id": 1786974103171,
-        "title": "Concession packaging range",
-        "category": "Product design",
-        "images": [
-            "assets/projects/commercial-concession-packaging-suite-1786974089267-3.web.webp",
-            "assets/projects/commercial-concession-packaging-suite-1786974084082-2.web.webp",
-            "assets/projects/commercial-concession-packaging-suite-1786974079530-1.web.webp",
-            "assets/projects/commercial-concession-packaging-suite-1786974096212-4.web.webp"
-        ],
-        "description": "Food trays, popcorn boxes and drinks cups designed as one matching range.\n\nHand sketches became dimensioned drawings, then SolidWorks models. The brand variations were rendered in KeyShot.",
-        "tags": [
-            "SolidWorks",
-            "KeyShot",
-            "Drawings"
-        ],
-        "videoUrl": ""
     }
 ];
 
@@ -272,7 +167,7 @@ let projects = initialProjects;
 const initialAboutData = {
     "subtitle": "About Atif",
     "title": "One engineer, from first sketch to final file",
-    "desc": "I'm Atif Abbas, a mechatronics and control engineer (UET Lahore) based in Lahore, Pakistan. For more than 6 years I've designed products, enclosures and machines for industry, freelance and local clients. As the only CAD engineer at my previous company, I took its Upwork account from $0 to Top Rated.\n\nSolidWorks is my main tool. I use ANSYS for simulation, and Blender for mesh work and scenes. You get editable CAD, STEP or STL files, and clear drawings.",
+    "desc": "I'm Atif Abbas, a mechatronics and control engineer (UET Lahore) based in Lahore, Pakistan. For more than 6 years I've designed products, enclosures and machines for industry, freelance and local clients.\n\nSolidWorks is my main tool. I use ANSYS for simulation, and Blender for mesh work and scenes. You get editable CAD, STEP or STL files, and clear drawings.",
     "image": "assets/about/atif-abbas.webp"
 };
 

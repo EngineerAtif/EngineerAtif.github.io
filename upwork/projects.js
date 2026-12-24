@@ -136,7 +136,7 @@ const projects = [
 const aboutData = {
     "subtitle": "About Atif",
     "title": "Practical Design. Clear Files.",
-    "desc": "I'm Atif, a mechatronics and control engineer (UET Lahore) based in Lahore, Pakistan. For 6+ years I've designed products, enclosures and machines for industry, freelance and local clients. As the only CAD engineer at my previous company, I took its Upwork account from $0 to Top Rated, handling projects from first client contact to finished product.\n\nSolidWorks is my main tool. I also use ANSYS for simulation, Fusion 360 for CAD, and Blender for renders and mesh work. You get editable CAD, STEP or STL files, and clear drawings.",
+    "desc": "I'm Atif, a mechatronics and control engineer (UET Lahore) based in Lahore, Pakistan. For 6+ years I've designed products, enclosures and machines for industry, freelance and local clients.\n\nSolidWorks is my main tool. I also use ANSYS for simulation, Fusion 360 for CAD, and Blender for renders and mesh work. You get editable CAD, STEP or STL files, and clear drawings.",
     "image": "assets/about.jpg"
 };
 function getProjects() { return projects; }
