@@ -69,6 +69,12 @@ section { scroll-margin-top: 68px; }
 .card p { color: var(--ink-2); font-size: 1rem; line-height: 1.5; }
 .card .tools { display: block; margin-top: 8px; font-size: .95rem; font-weight: 550; color: var(--teal-d); }
 
+.reviews { background: #fff; border-top: 1px solid var(--line); padding-block: clamp(56px, 7vw, 88px); }
+.rev-head p { margin-top: 10px; color: var(--ink-2); }
+.revs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 40px; }
+.revs figure { display: flex; flex-direction: column; margin: 0; padding-top: 18px; border-top: 4px solid var(--orange); }
+.revs blockquote { margin: 0; font-size: 1.25rem; line-height: 1.45; font-weight: 550; } .revs blockquote::before { content: "\201C"; } .revs blockquote::after { content: "\201D"; }
+.revs figcaption { margin-top: auto; padding-top: 18px; font-weight: 600; } .revs figcaption span { display: block; font-weight: 400; font-size: .95rem; color: var(--ink-2); }
 .services { background: var(--view); border-block: 1px solid var(--line); }
 .svc { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 40px; }
 .svc > div { padding-right: 32px; } .svc > div + div { padding-left: 32px; border-left: 1px solid var(--line); }
@@ -111,6 +117,7 @@ form textarea { resize: vertical; } .hint { display: block; margin-top: 6px; fon
 .case-text h2 { font-size: 1.7rem; } #case-desc p { margin-top: 14px; color: var(--ink-2); } .case-tools { margin: 18px 0; font-weight: 600; color: var(--teal-d); }
 
 @media (max-width: 960px) {
+    .revs { grid-template-columns: 1fr; gap: 32px; }
     .hero-grid { grid-template-columns: 1fr; min-height: 0; padding-block: 36px; }
     .stage { height: 320px; }
     .grid { gap: 32px 20px; } .card, .grid.all .card:nth-child(n) { grid-column: span 3; } .grid.all .card:nth-child(1) { grid-column: span 6; display: block; }
